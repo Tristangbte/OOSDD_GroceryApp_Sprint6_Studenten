@@ -42,6 +42,7 @@ namespace Grocery.Core.Data.Repositories
                     string color = reader.GetString(3);
                     int clientId = reader.GetInt32(4);
                     groceryLists.Add(new(id, name, date, color, clientId));
+                    //test
                 }
             }
             CloseConnection();
